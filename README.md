@@ -1,0 +1,2 @@
+# Deepseek-proje
+Proje deepsek
